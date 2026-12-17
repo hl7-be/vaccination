@@ -450,3 +450,10 @@ Description: "Vaccine Code Value Set - the types of vaccines that are administer
   * ^designation[=].value = "Product dat enkel immunoglobuline tegen orthopneumovirus bevat"
   * ^designation[+].language = #en
   * ^designation[=].value = "Product containing only Respiratory syncytial virus immune globulin (medicinal product)"
+
+* $sct#871740006 
+* $sct#1051000221104
+* $sct#871759008
+* $sct#774618008
+* $sct#871876003
+* $sct#871883005
